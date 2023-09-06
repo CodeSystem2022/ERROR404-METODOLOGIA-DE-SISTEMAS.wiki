@@ -28,9 +28,13 @@ En este repositorio el grupo <img width="40" height="40" src="https://img.icons8
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
-- Clase 1 - Miércoles 16 Agosto
+- [Clase 1](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_01/SistemaEstudiantes) - Miércoles 16 Agosto: Aplicación Sistema Estudiantes Parte 3 (Java)
 
-- Clase 2 -  Miércoles 23 Agosto
+- Clase 2 -  Miércoles 23 Agosto:
+
+-> Java: [Aplicación de Sistema Estudiantes con Spring Boot](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_02/estudiantes)
+
+-> Node: [Hola Mundo desde Node y algo más...](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/NODE/01-Hola-Mundo)
 
 - Clase 3 -  Miércoles 30 Agosto
 
@@ -48,16 +52,16 @@ En este repositorio el grupo <img width="40" height="40" src="https://img.icons8
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum y responsable de la tarea
 
-| CLASE | SCRUM | DESARROLLADOR/A |
-| ----- | ------ | -------------- |
-| 1 | Calle, Sonia | Chavez, Rodrigo |
-| 2 | Costa, Maria Eugenia | Navarro, Lucas |
-| 3 | Sanguinetti Flores, Pablo | Ahumada, Brian |
-| 4 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel |
-| 5 | Berrini, Alejandro | Calle, Sonia |
-| 6 | Chavez, Rodrigo | Costa, Maria Eugenia |
-| 7 | Ahumada, Brian | Alancay, Abel Matias |
-| 8 | Alsina, Maximiliano Gabriel | Berrini, Alejandro |
+| CLASE | SCRUM | DESARROLLADOR/A | FINALIZADO |
+| ----- | ------ | -------------- | ---------- |
+| 1 | Calle, Sonia | Chavez, Rodrigo | SI |
+| 2 | Costa, Maria Eugenia | Navarro, Lucas | SI |
+| 3 | Sanguinetti Flores, Pablo | Ahumada, Brian | x |
+| 4 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
+| 5 | Berrini, Alejandro | Calle, Sonia | x |
+| 6 | Chavez, Rodrigo | Costa, Maria Eugenia | x |
+| 7 | Ahumada, Brian | Alancay, Abel Matias | x |
+| 8 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | x |
 
 -> [Link al Dashboard](https://github.com/orgs/CodeSystem2022/projects/1160)
 
