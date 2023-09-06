@@ -28,11 +28,11 @@ En este repositorio el grupo <img width="40" height="40" src="https://img.icons8
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
-- [Clase 1](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_01/SistemaEstudiantes) - Miércoles 16 Agosto: Aplicación Sistema Estudiantes Parte 3 (Java)
+- Clase 1 - Miércoles 16 Agosto: Java -> [Aplicación Sistema Estudiantes Parte 3](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_01/SistemaEstudiantes)
 
 - Clase 2 -  Miércoles 23 Agosto:
 
--> Java: [Aplicación de Sistema Estudiantes con Spring Boot](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_02/estudiantes)
+-> Java: [Aplicación de Sistema Estudiantes con Spring Boot - parte 1](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_02/estudiantes)
 
 -> Node: [Hola Mundo desde Node y algo más...](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/NODE/01-Hola-Mundo)
 
