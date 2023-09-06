@@ -54,14 +54,14 @@ En este repositorio el grupo <img width="40" height="40" src="https://img.icons8
 
 | CLASE | SCRUM | DESARROLLADOR/A | FINALIZADO |
 | ----- | ------ | -------------- | ---------- |
-| 1 | Calle, Sonia | Chavez, Rodrigo | SI |
-| 2 | Costa, Maria Eugenia | Navarro, Lucas | SI |
-| 3 | Sanguinetti Flores, Pablo | Ahumada, Brian | x |
-| 4 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
-| 5 | Berrini, Alejandro | Calle, Sonia | x |
-| 6 | Chavez, Rodrigo | Costa, Maria Eugenia | x |
-| 7 | Ahumada, Brian | Alancay, Abel Matias | x |
-| 8 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | x |
+| 1 - 16AUG | Calle, Sonia | Chavez, Rodrigo | SI |
+| 2 - 23AUG | Costa, Maria Eugenia | Navarro, Lucas | SI |
+| 3 - 30AUG | Sanguinetti Flores, Pablo | Ahumada, Brian | x |
+| 4 - 6SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
+| 5 - 13SEP | Berrini, Alejandro | Calle, Sonia | x |
+| 6 - 20SEP | Chavez, Rodrigo | Costa, Maria Eugenia | x |
+| 7 - 27SEP | Ahumada, Brian | Alancay, Abel Matias | x |
+| 8 - 4OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro | x |
 
 -> [Link al Dashboard](https://github.com/orgs/CodeSystem2022/projects/1160)
 
