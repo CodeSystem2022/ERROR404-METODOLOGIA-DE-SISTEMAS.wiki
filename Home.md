@@ -46,6 +46,18 @@ En este repositorio el grupo <img width="40" height="40" src="https://img.icons8
 
 -> Java: [Aplicación de Sistema Estudiantes con Spring Boot](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_04/estudiantes) -> Parte 3(Java)
 
+-> Node: rofundizamos la teoría en Node
+
+- Clase 5 - Miércoles 13 Septiembre
+
+-> Java: Aplicación de Sistema Estudiantes con Spring Boot -> Parte 4
+
+-> Node: Ejecutamos viendo la asincronía de Node
+
+Clase 6 - Miércoles 20 Septiembre
+
+-> Java: Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01
+
 - Clase 5 -  Miércoles 13 Septiembre
 
 - Clase 6 -  Miércoles 20 Septiembre
