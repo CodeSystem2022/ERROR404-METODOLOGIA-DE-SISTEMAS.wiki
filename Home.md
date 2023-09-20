@@ -76,7 +76,7 @@ Clase 6 - Miércoles 20 Septiembre
 | 2 - 23AUG | Costa, Maria Eugenia | Navarro, Lucas | SI |
 | 3 - 30AUG | Sanguinetti Flores, Pablo | Ahumada, Brian | SI |
 | 4 - 6SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | SI |
-| 5 - 13SEP | Berrini, Alejandro | Calle, Sonia | x |
+| 5 - 13SEP | Berrini, Alejandro | Calle, Sonia | SI |
 | 6 - 20SEP | Chavez, Rodrigo | Costa, Maria Eugenia | x |
 | 7 - 27SEP | Ahumada, Brian | Alancay, Abel Matias | x |
 | 8 - 4OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro | x |
