@@ -60,13 +60,33 @@ Clase 6 - Miércoles 20 Septiembre
 
 -> Node: [variables de entorno](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/node_clase6)
 
-- Clase 5 -  Miércoles 13 Septiembre
+- Clase 5 - Miércoles 13 Septiembre:
+-> Java: [Aplicación de Sistema Estudiantes con Spring Boot](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_05/estudiantes) -> Parte 4
 
-- Clase 6 -  Miércoles 20 Septiembre
+-> Node: [Ejecutamos viendo la asincronía de Node](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/NODE5/Clase_05/01-Hola-Mundo)
 
-- Clase 7 - Miércoles 27 Septiembre
+- Clase 6 - Miércoles 20 Septiembre:
+-> Java: [Proyecto Tienda de Libros con SpringBoot y Swing](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/clase_06_tienda_libros) -> Parte 01
 
-- Clase 8 - Miércoles 4 Octubre 
+-> Node: [variables de entorno](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/node_clase6)
+
+- Clase 7 - Miércoles 27 Septiembre:
+-> java: [Proyecto Tienda de Libros con SpringBoot y Swing](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/clase_07_tienda_libros-parte2) -> Parte 02
+
+-> Node:[Herramienta de desarrollo y producción](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/node_clase7/01-hola-mundo)
+
+- Clase 8 - Miércoles 4 Octubre:
+-> java: [Proyecto Tienda de Libros con SpringBoot y Swing](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/clase_08_tienda_libros-parte3) -> Parte 03
+
+-> Node:[Herramienta de desarrollo y producción](https://https//github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/node_clase8)
+
+- Clase 9 - Miércoles 11 Octubre
+
+- Clase 10 - Miércoles 18 Octubre
+
+- Clase 11 - Miércoles 25 Octubre
+
+- Clase 12 - Miércoles 1 Noviembre
 
 ---
 
@@ -80,8 +100,8 @@ Clase 6 - Miércoles 20 Septiembre
 | 4 - 6SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | SI |
 | 5 - 13SEP | Berrini, Alejandro | Calle, Sonia | SI |
 | 6 - 20SEP | Chavez, Rodrigo | Costa, Maria Eugenia | SI |
-| 7 - 27SEP | Ahumada, Brian | Alancay, Abel Matias | x |
-| 8 - 4OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro | x |
+| 7 - 27SEP | Ahumada, Brian | Alancay, Abel Matias | SI |
+| 8 - 4OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro | SI |
 | 9 - 11OCT | Calle, Sonia | Chavez, Rodrigo | x |
 | 10 - 18OCT | Costa, Maria Eugenia | Navarro, Lucas | x |
 | 11 - 25OCT | Sanguinetti Flores, Pablo |  Ahumada, Brian | x |
