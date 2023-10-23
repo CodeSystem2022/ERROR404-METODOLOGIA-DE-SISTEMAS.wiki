@@ -82,6 +82,10 @@ Clase 6 - Miércoles 20 Septiembre
 
 - Clase 9 - Miércoles 11 Octubre
 
+-> [Java](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_09)
+
+-> [Node](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/node_clase9)
+
 - Clase 10 - Miércoles 18 Octubre
 
 - Clase 11 - Miércoles 25 Octubre
@@ -102,7 +106,7 @@ Clase 6 - Miércoles 20 Septiembre
 | 6 - 20SEP | Chavez, Rodrigo | Costa, Maria Eugenia | SI |
 | 7 - 27SEP | Ahumada, Brian | Alancay, Abel Matias | SI |
 | 8 - 4OCT | Alsina, Maximiliano Gabriel | Berrini, Alejandro | SI |
-| 9 - 11OCT | Calle, Sonia | Chavez, Rodrigo | x |
+| 9 - 11OCT | Calle, Sonia | Chavez, Rodrigo | SI |
 | 10 - 18OCT | Costa, Maria Eugenia | Navarro, Lucas | x |
 | 11 - 25OCT | Sanguinetti Flores, Pablo |  Ahumada, Brian | x |
 | 12 - 1NOV | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
