@@ -86,7 +86,7 @@ Clase 6 - Miércoles 20 Septiembre
 
 -> [Node](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/node_clase9)
 
-- Clase 10 - Miércoles 18 Octubre
+- Clase 10 - Miércoles 18 Octubre: [Java](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/Clase_10) y [Node](https://github.com/CodeSystem2022/ERROR404-METODOLOGIA-DE-SISTEMAS/tree/main/node_clase10)
 
 - Clase 11 - Miércoles 25 Octubre
 
